@@ -4,7 +4,7 @@ const Download = () => {
   const handleDownload = () => {
     // Create a download link for the APK file
     const link = document.createElement('a');
-    link.href = 'Bhavya-App.apk'; // Path to your APK file in public folder
+    link.href = '/Bhavya-App.apk'; // Path to your APK file in public folder
     link.download = 'Bhavya-App.apk';
     document.body.appendChild(link);
     link.click();
